@@ -1,0 +1,75 @@
+{
+  "name": "create-discobase",
+  "version": "3.0.0",
+  "description": "Easily create and manage your Discord bot with our powerful toolkit! 🚀",
+  "main": "src/index.js",
+  "bin": {
+    "create-discobase": "./setup.mjs"
+  },
+  "scripts": {
+    "start": "node .",
+    "generate": "node cli.js",
+    "manage": "node manage.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.7.0",
+    "@grpc/grpc-js": "^1.14.3",
+    "@grpc/proto-loader": "^0.8.0",
+    "axios": "^1.13.6",
+    "boxen": "^8.0.1",
+    "chalk": "^4.1.2",
+    "chokidar": "^4.0.3",
+    "cli-progress": "^3.12.0",
+    "cors": "^2.8.5",
+    "discobase-core": "^1.0.3",
+    "discord.js": "^14.25.1",
+    "express": "^5.2.1",
+    "figlet": "^1.10.0",
+    "fs-extra": "^10.1.0",
+    "gradient-string": "^3.0.0",
+    "micromatch": "^4.0.8",
+    "mongodb": "^6.18.0",
+    "mongoose": "^8.23.0",
+    "multer": "^2.1.0",
+    "set-interval-async": "^3.0.3",
+    "ws": "^8.19.0"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "commands",
+    "command handler",
+    "event handler",
+    "handler",
+    "discobase",
+    "toolkit",
+    "discord.js"
+  ],
+  "author": "Ethical Programmer",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ethical-programmer/create-discobase"
+  },
+  "homepage": "https://www.discobase.site/",
+  "bugs": {
+    "url": "https://github.com/ethical-programmer/create-discobase/issues"
+  },
+  "contributors": [
+    {
+      "name": "Ethical Programmer",
+      "url": "https://github.com/ethical-programmer"
+    },
+    {
+      "name": "Krunal Patil",
+      "url": "https://github.com/KrunalPatil6214"
+    }
+  ]
+}

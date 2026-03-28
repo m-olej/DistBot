@@ -1,0 +1,25 @@
+{
+  "bot": {
+    "token": "",
+    "id": "",
+    "admins": [
+      ""
+    ],
+    "ownerId": "",
+    "developerCommandsServerIds": [
+      ""
+    ]
+  },
+  "database": {
+    "mongodbUrl": ""
+  },
+  "logging": {
+    "guildJoinLogsId": "",
+    "guildLeaveLogsId": "",
+    "commandLogsChannelId": "",
+    "errorLogs": ""
+  },
+  "prefix": {
+    "value": "/"
+  }
+}
